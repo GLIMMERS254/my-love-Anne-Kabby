@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Kabby 💙</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div class="hearts"></div>
+
+  <!-- Her photo -->
+  <div class="photo-container">
+    <img src="ann.jpg" alt="Ann Kaboo" class="heart-photo">
+  </div>
+
+  <!-- Countdown -->
+  <div class="countdown" id="countdown"></div>
+
+  <!-- Love letter -->
+  <div class="letter" id="letter">
+    <h1>To My Love, Kabby 💖</h1>
+    <p id="letter-text"></p>
+  </div>
+
+  <!-- Gift boxes -->
+  <div class="gift-boxes">
+    <img src="chocolate.png" alt="Chocolate" class="box" data-content="Chocolate 🍫">
+    <img src="gift.png" alt="Gift" class="box" data-content="Special surprise gift 🎁">
+    <img src="cookies.png" alt="Cookies" class="box" data-content="Cookies / Oreo 🍪">
+    <img src="cake.png" alt="Cake" class="box" data-content="Cake 🎂">
+  </div>
+
+  <!-- Gift modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p id="modal-text"></p>
+    </div>
+  </div>
+
+  <!-- Music & voice controls -->
+  <div class="controls">
+    <button id="music-toggle">🎵 Play/Pause Music</button>
+    <input type="range" id="volume" min="0" max="1" step="0.1">
+    <button id="voice-toggle">🎤 Play Voice</button>
+  </div>
+
+  <!-- Mini game -->
+  <div class="game">
+    <h2>Catch the Hearts 💖</h2>
+    <canvas id="gameCanvas" width="300" height="200"></canvas>
+    <p>Score: <span id="score">0</span></p>
+  </div>
+
+  <!-- Audio elements -->
+  <audio id="music" loop autoplay>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="voice">
+    <source src="voice.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
